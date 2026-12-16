@@ -1,0 +1,9 @@
+{
+  "name": "SentinelTek mPost \u2014 Contr\u00f4le de Rondes NFC",
+  "short_name": "SentinelTek",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "description": "Application de rondes de s\u00e9curit\u00e9 NFC, g\u00e9olocalisation GPS et main courante temps r\u00e9el."
+}
